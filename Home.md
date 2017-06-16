@@ -6,6 +6,9 @@ An OTU is considered a core OTU if
 
 `./panbiom.py BIOM_FILE OUTPUT_FILE`
 
+***Note:** If the biom file does not contain a taxonomy column option -p has to be set to False. 
+
+
 ***
 
 
