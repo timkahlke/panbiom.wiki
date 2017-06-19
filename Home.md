@@ -15,10 +15,7 @@ An OTU is considered a core OTU if
 ## Example 2: complete core with threshold
 An OTU is considered a core OTU if
 * it is present in all samples/treatments in the biom file
-* the abundance in all samples/treatments is equal or higher than the given threshold (threshold calculated per sample!)
-
-The actual threshold value will be calculated by 
-_sum of all abundance values * GIVEN_THRESHOLD_
+* the abundance in each sample/treatment is equal or higher than the given threshold (threshold calculated per sample!)
 
 `./panbiom.py -m GIVEN_THRESHOLD BIOM_FILE OUTPUT_FILE`
 
@@ -26,7 +23,7 @@ _sum of all abundance values * GIVEN_THRESHOLD_
 ## Example 3: Treatment core OTUs based on the treatment abundance threshold
 An OTU is considered a core OTU if
 * it is present in all samples/treatments given in the treatment file
-* the abundance in all given samples/treatments is above the given threshold **wrt the per-sample abundance sum**
+* the abundance in each given sample/treatment is above the given threshold **wrt the per-sample abundance sum**
 
 `./panbiom.py -m GIVEN_THRESHOLD -t TREATMENT_FILE BIOM_FILE OUTPUT_FILE`
 
@@ -37,7 +34,7 @@ Here, the TREATMENT_FILE is a text file of sample/treatment names that should be
 
 ## Example 4: Core of given replicate threshold
 An OTU is considered a core OTU if
-* the OTU abundance is equal or bigger the given threshold in at least given number of replicates per treatment
+* the OTU abundance is equal or higger than the given threshold in at least given number of replicates per treatment
 
 `./panbiom.py -m GIVEN_THRESHOLD -t TREATMENT_FILE -r NUMBER_OF_REPLICATES BIOM_FILE OUTPUT_FILE`
 
